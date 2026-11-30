@@ -2218,5 +2218,7 @@
    "h1": "Archivo",
    "chars": 2890
   }
- }
+ },
+ {"id": 55, "title": "Dirty Hands", "url": "https://dirtyhands.space/", "domain": "dirtyhands.space", "hitman_category": null, "my_categories": ["Design"], "my_tags": ["sound", "click effect", "earth texture", "interactive"], "my_note": "I like the sound effect and the earth effect on click.", "embed": "no_block_declared", "img": {"desktop": "img/1-55-55-d.jpg", "mobile": null}, "palette": ["#ffffff", "#000000", "#ecebe9", "#2f2c29", "#bcb5ab"], "cookie_note": null, "capture_flag": null, "captured_on": "Nov 30, 2026", "live": true, "fonts": {"fonts": [{"family": "CoFo Sans", "share": 96, "status": "loaded"}, {"family": "CoFo Cinema", "share": 4, "status": "loaded"}], "h1": "CoFo Cinema", "chars": 2207}},
+ {"id": 56, "title": "Aino", "url": "https://aino.agency/", "domain": "aino.agency", "hitman_category": null, "my_categories": ["Design"], "my_tags": ["ASCII", "typography", "animation", "interactive"], "my_note": "I like the typography effect that draws shapes using only characters.", "embed": "no_block_declared", "img": {"desktop": "img/3-56-56-d.jpg", "mobile": null}, "palette": ["#f5f5f0", "#181818", "#aeaeab", "#cfcfcb", "#e8e8e3"], "cookie_note": null, "capture_flag": null, "captured_on": "Nov 30, 2026", "live": true, "fonts": {"fonts": [{"family": "mono", "share": 72, "status": "loaded"}, {"family": "abcplus", "share": 28, "status": "loaded"}], "h1": "abcplus", "chars": 2840}}
 ]
